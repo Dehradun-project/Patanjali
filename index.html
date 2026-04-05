@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GANGASHRAYA — Approved Plotted Development | Haridwar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --saffron: #C8660A;
+  --saffron-light: #E8843A;
+  --gold: #B8960C;
+  --gold-light: #D4AF37;
+  --cream: #FBF6ED;
+  --ivory: #F5EDD8;
+  --dark: #1A1208;
+  --brown: #3D2B0E;
+  --green: #2D5016;
+  --green-light: #4A7A22;
+  --text: #2C1F0A;
+  --text-muted: #7A6040;
+  --border: rgba(184,150,12,0.2);
+  --white: #FFFDF8;
+}
+html { scroll-behavior:smooth; }
+body { font-family:'DM Sans',sans-serif; background:var(--cream); color:var(--text); overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+
+/* ─── TYPOGRAPHY ─── */
+.display { font-family:'Cormorant Garamond',serif; }
+.devanagari { font-family:'Tiro Devanagari Sanskrit',serif; }
+
+/* ─── SHARED ─── */
+.tag { display:inline-block; font-size:10px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--saffron); border:1px solid rgba(200,102,10,.3); padding:4px 14px; border-radius:2px; margin-bottom:14px; }
+.tag-gold { color:var(--gold); border-color:rgba(184,150,12,.3); }
+.sec-h { font-family:'Cormorant Garamond',serif; font-size:clamp(28px,6vw,48px); font-weight:600; line-height:1.18; letter-spacing:-.01em; color:var(--dark); margin-bottom:14px; }
+.sec-p { font-size:15px; color:var(--text-muted); line-height:1.78; }
+.gold-line { width:48px; height:2px; background:linear-gradient(90deg,var(--gold),transparent); margin:14px 0 22px; }
+.divider { height:1px; background:linear-gradient(90deg,transparent,var(--border),transparent); margin:0; }
+
+/* ─── ANNOUNCEMENT BAR ─── */
+.ann { background:var(--dark); padding:9px 20px; text-align:center; }
+.ann-text { font-size:12px; font-weight:500; color:#D4AF37; letter-spacing:.06em; text-transform:uppercase; }
+.ann-text span { color:#E8843A; }
+
+/* ─── NAVIGATION ─── */
+nav { position:sticky; top:0; z-index:200; background:rgba(251,246,237,.97); backdrop-filter:blur(16px); border-bottom:1px solid var(--border); padding:0 20px; height:60px; display:flex; align-items:center; justify-content:space-between; }
+.nav-logo { display:flex; flex-direction:column; line-height:1; }
+.logo-main { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:700; color:var(--dark); letter-spacing:.04em; }
+.logo-main span { color:var(--saffron); }
+.logo-sub { font-size:9px; color:var(--text-muted); letter-spacing:.14em; text-transform:uppercase; margin-top:1px; }
+.nav-right { display:flex; align-items:center; gap:10px; }
+.nav-cta { background:var(--saffron); color:#fff; border:none; padding:9px 18px; border-radius:3px; font:600 13px 'DM Sans',sans-serif; cursor:pointer; white-space:nowrap; transition:all .2s; }
+.nav-cta:hover { background:var(--brown); }
+.nav-links { display:none; gap:24px; list-style:none; }
+.nav-links a { font-size:13px; color:var(--text-muted); text-decoration:none; font-weight:500; transition:color .2s; letter-spacing:.02em; }
+.nav-links a:hover { color:var(--saffron); }
+.hamburger { display:flex; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:4px; }
+.hamburger span { display:block; width:20px; height:1.5px; background:var(--text-muted); border-radius:2px; transition:all .3s; }
+.mob-nav { display:none; position:fixed; top:60px; left:0; right:0; background:rgba(251,246,237,.99); border-bottom:1px solid var(--border); padding:16px 20px 24px; z-index:199; flex-direction:column; }
+.mob-nav.open { display:flex; }
+.mob-nav a { display:block; font-size:15px; font-weight:500; color:var(--text-muted); text-decoration:none; padding:13px 0; border-bottom:1px solid var(--border); transition:color .2s; }
+.mob-nav a:last-of-type { border:none; }
+.mob-cta-btn { margin-top:14px; display:block; background:var(--saffron); color:#fff; border-radius:3px; padding:14px; text-align:center; font-weight:600; font-size:15px; text-decoration:none; }
+
+/* ─── HERO ─── */
+.hero { min-height:calc(100svh - 94px); background:var(--dark); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:60px 24px 52px; position:relative; overflow:hidden; }
+
+/* Mandala BG */
+.hero::before { content:''; position:absolute; inset:0; background:
+  radial-gradient(ellipse 70% 60% at 50% 30%, rgba(200,102,10,.12), transparent 70%),
+  radial-gradient(ellipse 40% 40% at 80% 80%, rgba(184,150,12,.08), transparent 60%),
+  radial-gradient(ellipse 30% 30% at 10% 70%, rgba(45,80,22,.1), transparent 60%); }
+.hero-pattern { position:absolute; inset:0; background-image:radial-gradient(circle, rgba(212,175,55,.06) 1px, transparent 1px); background-size:28px 28px; }
+
+.hero-om { font-size:clamp(52px,12vw,88px); color:var(--gold-light); opacity:.15; position:absolute; top:16px; left:50%; transform:translateX(-50%); font-family:'Tiro Devanagari Sanskrit',serif; line-height:1; pointer-events:none; }
+
+.hero-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(184,150,12,.12); border:1px solid rgba(212,175,55,.3); color:var(--gold-light); padding:6px 16px; border-radius:2px; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; margin-bottom:20px; position:relative; }
+.badge-dot { width:5px; height:5px; background:#4AE54A; border-radius:50%; animation:pulse 2s ease infinite; }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.3;transform:scale(1.5)} }
+
+.hero-h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(42px,11vw,88px); font-weight:700; line-height:1.0; letter-spacing:.04em; color:#FBF6ED; margin-bottom:6px; position:relative; text-transform:uppercase; }
+.hero-h1 .gold { color:var(--gold-light); }
+
+.hero-tagline-dev { font-family:'Tiro Devanagari Sanskrit',serif; font-size:clamp(14px,3.5vw,20px); color:rgba(212,175,55,.7); letter-spacing:.04em; margin-bottom:14px; position:relative; }
+
+.hero-sub { font-size:clamp(13px,3.5vw,16px); color:rgba(245,237,216,.65); line-height:1.78; max-width:580px; margin-bottom:36px; position:relative; font-weight:300; letter-spacing:.02em; }
+.hero-sub strong { color:var(--gold-light); font-weight:500; }
+
+.hero-ctas { display:flex; flex-direction:column; gap:12px; width:100%; max-width:340px; margin-bottom:40px; position:relative; }
+.cta-p { display:flex; align-items:center; justify-content:center; gap:8px; background:var(--saffron); color:#fff; padding:15px; border-radius:3px; font:600 15px 'DM Sans',sans-serif; text-decoration:none; transition:all .25s; letter-spacing:.03em; }
+.cta-p:active { background:#a5530a; transform:scale(.98); }
+.cta-s { display:flex; align-items:center; justify-content:center; gap:8px; border:1px solid rgba(212,175,55,.35); color:var(--gold-light); padding:14px; border-radius:3px; font:500 15px 'DM Sans',sans-serif; text-decoration:none; transition:all .25s; letter-spacing:.02em; }
+.cta-s:active { background:rgba(212,175,55,.08); }
+
+/* Hero stats */
+.hero-stats { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.1); border-radius:4px; overflow:hidden; width:100%; max-width:480px; position:relative; }
+.hs { background:rgba(26,18,8,.6); padding:16px 12px; text-align:center; }
+.hs-n { font-family:'Cormorant Garamond',serif; font-size:clamp(24px,6vw,32px); font-weight:700; color:var(--gold-light); line-height:1; margin-bottom:4px; }
+.hs-l { font-size:10px; color:rgba(245,237,216,.5); letter-spacing:.08em; text-transform:uppercase; line-height:1.4; }
+
+/* ─── TRIPLE GLORY (USP) ─── */
+.triple { padding:0 20px 60px; background:var(--dark); }
+.triple-grid { display:grid; grid-template-columns:1fr; gap:0; border:1px solid rgba(255,255,255,.07); border-radius:6px; overflow:hidden; }
+.tg-card { padding:28px 24px; border-bottom:1px solid rgba(255,255,255,.07); position:relative; overflow:hidden; }
+.tg-card:last-child { border:none; }
+.tg-card::before { content:''; position:absolute; inset:0; background:linear-gradient(135deg, rgba(200,102,10,.04), transparent 60%); }
+.tg-icon { font-size:32px; margin-bottom:12px; display:block; }
+.tg-title { font-family:'Cormorant Garamond',serif; font-size:20px; font-weight:700; color:#FBF6ED; margin-bottom:8px; }
+.tg-desc { font-size:13px; color:rgba(245,237,216,.55); line-height:1.7; }
+.tg-highlight { display:inline-block; margin-top:10px; font-size:12px; font-weight:600; color:var(--gold-light); background:rgba(184,150,12,.1); border:1px solid rgba(184,150,12,.2); padding:3px 12px; border-radius:2px; letter-spacing:.04em; }
+
+/* ─── LOCATION SECTION ─── */
+.location { padding:60px 20px; background:var(--cream); }
+.loc-layout { display:flex; flex-direction:column; gap:36px; }
+.loc-map-placeholder { background:linear-gradient(135deg, #1A1208, #2D1A06); border:1px solid var(--border); border-radius:8px; aspect-ratio:16/9; display:flex; flex-direction:column; align-items:center; justify-content:center; position:relative; overflow:hidden; }
+.loc-map-placeholder::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at center, rgba(200,102,10,.12), transparent 70%); }
+.map-icon { font-size:40px; margin-bottom:12px; position:relative; }
+.map-label { font-family:'Cormorant Garamond',serif; font-size:22px; color:var(--gold-light); font-weight:600; position:relative; text-align:center; }
+.map-sub { font-size:12px; color:var(--text-muted); margin-top:6px; position:relative; text-align:center; letter-spacing:.06em; text-transform:uppercase; }
+.map-pin { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+.pin-dot { width:16px; height:16px; background:var(--saffron); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 8px rgba(200,102,10,.2); animation:pin-pulse 2s ease infinite; }
+@keyframes pin-pulse { 0%,100%{box-shadow:0 0 0 8px rgba(200,102,10,.2)} 50%{box-shadow:0 0 0 16px rgba(200,102,10,.05)} }
+
+/* Distance cards */
+.dist-cards { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.dc { background:var(--white); border:1px solid var(--border); border-radius:6px; padding:16px 14px; text-align:center; transition:border-color .2s,transform .2s; }
+.dc:hover { border-color:rgba(200,102,10,.3); transform:translateY(-2px); }
+.dc-icon { font-size:22px; margin-bottom:8px; display:block; }
+.dc-name { font-size:11px; font-weight:600; color:var(--text-muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:5px; }
+.dc-dist { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:700; color:var(--saffron); }
+.dc-note { font-size:10px; color:var(--text-muted); margin-top:3px; line-height:1.4; }
+
+/* ─── AKHADA SECTION ─── */
+.akhada { padding:60px 20px; background:linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%); position:relative; overflow:hidden; }
+.akhada::before { content:'ॐ'; position:absolute; right:-20px; top:20px; font-family:'Tiro Devanagari Sanskrit',serif; font-size:200px; color:var(--gold); opacity:.04; line-height:1; pointer-events:none; }
+.akhada-layout { display:flex; flex-direction:column; gap:36px; }
+.akhada-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(45,80,22,.06); border:1px solid rgba(45,80,22,.18); color:var(--green-light); padding:6px 14px; border-radius:2px; font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:12px; }
+
+.akhada-facts { display:grid; grid-template-columns:1fr; gap:10px; }
+.af { display:flex; gap:12px; align-items:flex-start; background:var(--white); border:1px solid var(--border); border-radius:6px; padding:16px; }
+.af-icon { flex-shrink:0; width:38px; height:38px; background:rgba(45,80,22,.08); border:1px solid rgba(45,80,22,.15); border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:17px; }
+.af-title { font-family:'Cormorant Garamond',serif; font-size:16px; font-weight:700; color:var(--dark); margin-bottom:3px; }
+.af-desc { font-size:13px; color:var(--text-muted); line-height:1.65; }
+
+.akhada-impact { background:linear-gradient(135deg, rgba(45,80,22,.07), rgba(45,80,22,.03)); border:1px solid rgba(45,80,22,.15); border-left:3px solid var(--green-light); border-radius:6px; padding:20px; margin-top:6px; }
+.ai-title { font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:700; color:var(--green); margin-bottom:8px; }
+.ai-text { font-size:14px; color:var(--text-muted); line-height:1.72; }
+.ai-text strong { color:var(--green); font-weight:500; }
+
+/* ─── PATANJALI ADJACENCY ─── */
+.patanjali { padding:60px 20px; background:var(--dark); }
+.pat-layout { display:flex; flex-direction:column; gap:32px; }
+.pat-badge { display:inline-flex; align-items:center; gap:6px; background:rgba(232,132,58,.1); border:1px solid rgba(232,132,58,.25); color:var(--saffron-light); padding:5px 14px; border-radius:2px; font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+.pat-headline { font-family:'Cormorant Garamond',serif; font-size:clamp(24px,6vw,40px); font-weight:600; color:#FBF6ED; line-height:1.2; margin-bottom:12px; }
+.pat-p { font-size:14px; color:rgba(245,237,216,.6); line-height:1.78; }
+.pat-facts { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:6px; }
+.pf { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.07); border-radius:6px; padding:16px 14px; text-align:center; }
+.pf-num { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:700; color:var(--saffron-light); margin-bottom:4px; }
+.pf-label { font-size:11px; color:rgba(245,237,216,.45); text-transform:uppercase; letter-spacing:.06em; line-height:1.4; }
+
+/* ─── PLOT SIZES ─── */
+.plots { padding:60px 20px; background:var(--cream); }
+.plots-header { text-align:center; margin-bottom:40px; }
+.plot-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.plot-card { background:var(--white); border:1px solid var(--border); border-radius:6px; padding:20px 16px; text-align:center; position:relative; overflow:hidden; transition:border-color .2s,transform .2s; }
+.plot-card:hover { border-color:rgba(200,102,10,.3); transform:translateY(-3px); }
+.plot-card.featured { background:linear-gradient(135deg, var(--dark), #2D1A06); border-color:rgba(212,175,55,.3); }
+.plot-card.featured .plot-size { color:var(--gold-light); }
+.plot-card.featured .plot-type { color:rgba(245,237,216,.6); }
+.plot-card.featured .plot-price { color:var(--saffron-light); }
+.plot-card.featured .plot-note { color:rgba(245,237,216,.45); }
+.plot-badge { position:absolute; top:10px; right:10px; background:var(--saffron); color:#fff; font-size:9px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:2px 8px; border-radius:2px; }
+.plot-badge.gold { background:var(--gold); }
+.plot-icon { font-size:20px; margin-bottom:10px; display:block; }
+.plot-type { font-size:10px; font-weight:600; color:var(--text-muted); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
+.plot-size { font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:700; color:var(--dark); line-height:1; }
+.plot-size span { font-size:14px; font-weight:400; }
+.plot-price { font-size:13px; font-weight:600; color:var(--saffron); margin-top:8px; }
+.plot-note { font-size:11px; color:var(--text-muted); margin-top:4px; line-height:1.4; }
+
+/* ─── WHY BUY ─── */
+.why { padding:60px 20px; background:var(--ivory); }
+.why-grid { display:grid; grid-template-columns:1fr; gap:14px; margin-top:36px; }
+.wc { display:flex; gap:14px; background:var(--white); border:1px solid var(--border); border-radius:6px; padding:20px; transition:border-color .2s; }
+.wc:hover { border-color:rgba(200,102,10,.25); }
+.wc-icon { flex-shrink:0; width:42px; height:42px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:19px; background:rgba(200,102,10,.07); border:1px solid rgba(200,102,10,.15); }
+.wc-title { font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:700; color:var(--dark); margin-bottom:5px; }
+.wc-desc { font-size:13px; color:var(--text-muted); line-height:1.7; }
+
+/* ─── TESTIMONIAL / SOCIAL PROOF ─── */
+.proof { padding:60px 20px; background:var(--cream); }
+.proof-header { text-align:center; margin-bottom:36px; }
+.proof-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+.pc { background:var(--white); border:1px solid var(--border); border-radius:6px; padding:24px; }
+.pc-stars { display:flex; gap:2px; margin-bottom:12px; }
+.pc-stars span { color:var(--gold); font-size:14px; }
+.pc-text { font-family:'Cormorant Garamond',serif; font-size:17px; font-style:italic; color:var(--dark); line-height:1.65; margin-bottom:18px; }
+.pc-author { display:flex; align-items:center; gap:10px; border-top:1px solid var(--border); padding-top:14px; }
+.pc-av { width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:15px; color:#fff; flex-shrink:0; }
+.pc-name { font-weight:600; font-size:14px; color:var(--dark); }
+.pc-role { font-size:11px; color:var(--text-muted); margin-top:2px; letter-spacing:.02em; }
+
+/* ─── OBJECTION HANDLING ─── */
+.objections { padding:60px 20px; background:var(--dark); }
+.obj-header { margin-bottom:36px; }
+.obj-list { display:flex; flex-direction:column; gap:0; border:1px solid rgba(255,255,255,.08); border-radius:6px; overflow:hidden; }
+.obj-item { border-bottom:1px solid rgba(255,255,255,.07); background:rgba(255,255,255,.02); }
+.obj-item:last-child { border:none; }
+.obj-q { display:flex; justify-content:space-between; align-items:center; padding:16px 18px; cursor:pointer; gap:14px; -webkit-tap-highlight-color:transparent; }
+.obj-q-text { font-size:14px; font-weight:500; color:rgba(245,237,216,.85); line-height:1.5; }
+.obj-icon { flex-shrink:0; width:24px; height:24px; border:1px solid rgba(255,255,255,.15); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:14px; color:rgba(245,237,216,.4); transition:all .25s; }
+.obj-q.open .obj-icon { border-color:rgba(200,102,10,.4); color:var(--saffron-light); transform:rotate(45deg); }
+.obj-q.open .obj-q-text { color:#FBF6ED; }
+.obj-a { max-height:0; overflow:hidden; transition:max-height .35s ease; }
+.obj-a.open { max-height:200px; }
+.obj-a p { font-size:13px; color:rgba(245,237,216,.55); line-height:1.75; padding:0 18px 18px; }
+.obj-a p strong { color:var(--gold-light); font-weight:500; }
+
+/* ─── INVESTMENT CASE ─── */
+.investment { padding:60px 20px; background:var(--ivory); }
+.inv-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:32px; }
+.inv-card { background:var(--white); border:1px solid var(--border); border-radius:6px; padding:20px 16px; text-align:center; }
+.inv-icon { font-size:24px; margin-bottom:10px; display:block; }
+.inv-num { font-family:'Cormorant Garamond',serif; font-size:28px; font-weight:700; color:var(--saffron); margin-bottom:4px; }
+.inv-label { font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.06em; line-height:1.4; }
+
+/* ─── LAYOUT CONCEPT ─── */
+.layout { padding:60px 20px; background:var(--cream); }
+.layout-box { background:var(--white); border:2px solid var(--border); border-radius:8px; overflow:hidden; }
+.lb-header { background:var(--dark); padding:16px 20px; display:flex; justify-content:space-between; align-items:center; }
+.lb-title { font-family:'Cormorant Garamond',serif; font-size:16px; font-weight:600; color:var(--gold-light); letter-spacing:.04em; }
+.lb-badge { font-size:10px; color:rgba(245,237,216,.5); letter-spacing:.06em; text-transform:uppercase; }
+
+/* Text-based layout map */
+.layout-map { padding:20px; display:grid; grid-template-columns:repeat(5,1fr); grid-template-rows:repeat(6,40px); gap:3px; min-height:280px; }
+.lm-cell { border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:9px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; text-align:center; line-height:1.3; }
+.lm-road-main { background:rgba(200,102,10,.15); border:1px solid rgba(200,102,10,.3); color:var(--saffron); grid-column:1/-1; }
+.lm-highway { background:var(--saffron); color:#fff; grid-column:1/-1; font-size:10px; letter-spacing:.06em; }
+.lm-premium { background:rgba(184,150,12,.12); border:1px solid rgba(184,150,12,.25); color:var(--gold); }
+.lm-std { background:rgba(45,80,22,.07); border:1px solid rgba(45,80,22,.15); color:var(--green-light); }
+.lm-park { background:rgba(45,80,22,.15); border:1px solid rgba(45,80,22,.3); color:var(--green); }
+.lm-temple { background:rgba(200,102,10,.1); border:1px solid rgba(200,102,10,.25); color:var(--saffron); }
+.lm-akhada { background:rgba(61,43,14,.12); border:1px solid rgba(61,43,14,.25); color:var(--brown); }
+.lm-road { background:rgba(0,0,0,.06); border:1px solid rgba(0,0,0,.08); color:#999; }
+.lm-entry { background:var(--dark); color:var(--gold-light); }
+.lm-corner { background:rgba(184,150,12,.2); border:2px solid var(--gold); color:var(--gold); }
+
+.layout-legend { padding:16px 20px; border-top:1px solid var(--border); display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.ll { display:flex; align-items:center; gap:7px; font-size:11px; color:var(--text-muted); }
+.ll-dot { width:10px; height:10px; border-radius:2px; flex-shrink:0; }
+
+/* ─── PHASE PLAN ─── */
+.phase { padding:60px 20px; background:var(--ivory); }
+.phase-steps { display:flex; flex-direction:column; gap:0; margin-top:36px; }
+.ps { display:flex; gap:16px; padding:20px 0; border-bottom:1px solid var(--border); }
+.ps:last-child { border:none; }
+.ps-num { flex-shrink:0; width:40px; height:40px; background:var(--dark); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:700; color:var(--gold-light); }
+.ps-title { font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:700; color:var(--dark); margin-bottom:5px; }
+.ps-desc { font-size:13px; color:var(--text-muted); line-height:1.7; }
+.ps-tag { display:inline-block; margin-top:8px; font-size:10px; font-weight:600; color:var(--saffron); border:1px solid rgba(200,102,10,.25); padding:2px 10px; border-radius:2px; letter-spacing:.05em; text-transform:uppercase; }
+
+/* ─── TRUST SECTION ─── */
+.trust { padding:60px 20px; background:var(--white); }
+.trust-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:32px; }
+.trc { background:var(--cream); border:1px solid var(--border); border-radius:6px; padding:18px 14px; text-align:center; }
+.trc-icon { font-size:24px; margin-bottom:8px; display:block; }
+.trc-title { font-family:'Cormorant Garamond',serif; font-size:15px; font-weight:700; color:var(--dark); margin-bottom:4px; }
+.trc-desc { font-size:11px; color:var(--text-muted); line-height:1.5; }
+
+/* ─── CONTACT / CTA ─── */
+.contact { padding:60px 20px; background:var(--dark); position:relative; overflow:hidden; }
+.contact::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 50% 50%, rgba(200,102,10,.1), transparent 70%); }
+.contact-inner { position:relative; z-index:1; text-align:center; max-width:560px; margin:0 auto; }
+.contact-h { font-family:'Cormorant Garamond',serif; font-size:clamp(28px,7vw,48px); font-weight:700; color:#FBF6ED; margin-bottom:10px; line-height:1.15; }
+.contact-p { font-size:14px; color:rgba(245,237,216,.55); line-height:1.78; margin-bottom:32px; }
+
+.contact-form { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:24px; text-align:left; }
+.cf-title { font-family:'Cormorant Garamond',serif; font-size:20px; font-weight:600; color:var(--gold-light); margin-bottom:20px; text-align:center; }
+.cf-grid { display:grid; grid-template-columns:1fr; gap:12px; }
+.cf-group { display:flex; flex-direction:column; gap:5px; }
+.cf-group label { font-size:10px; font-weight:600; color:rgba(245,237,216,.4); letter-spacing:.1em; text-transform:uppercase; }
+.cf-group input, .cf-group select, .cf-group textarea { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:4px; color:#FBF6ED; font-family:'DM Sans',sans-serif; font-size:14px; padding:12px 14px; outline:none; transition:border-color .2s; width:100%; -webkit-appearance:none; appearance:none; }
+.cf-group input::placeholder, .cf-group textarea::placeholder { color:rgba(245,237,216,.25); }
+.cf-group input:focus, .cf-group select:focus { border-color:rgba(200,102,10,.5); }
+.cf-group select option { background:#1A1208; color:#FBF6ED; }
+.cf-group textarea { resize:vertical; min-height:70px; }
+.cf-submit { width:100%; background:var(--saffron); color:#fff; border:none; padding:16px; border-radius:4px; font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:700; cursor:pointer; transition:all .25s; margin-top:4px; letter-spacing:.04em; }
+.cf-submit:hover { background:#a5530a; }
+.cf-submit:active { transform:scale(.98); }
+.cf-note { font-size:11px; color:rgba(245,237,216,.3); text-align:center; margin-top:10px; line-height:1.6; }
+
+/* Contact alternatives */
+.contact-alts { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:20px; }
+.ca { display:flex; align-items:center; gap:10px; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:6px; padding:14px; text-decoration:none; transition:border-color .2s; }
+.ca:hover { border-color:rgba(200,102,10,.3); }
+.ca-icon { font-size:20px; flex-shrink:0; }
+.ca-label { font-size:10px; color:rgba(245,237,216,.4); text-transform:uppercase; letter-spacing:.06em; }
+.ca-value { font-size:13px; font-weight:600; color:rgba(245,237,216,.8); margin-top:2px; }
+
+/* ─── FOOTER ─── */
+footer { background:rgba(10,7,2,1); padding:36px 20px 28px; }
+.footer-top { display:flex; flex-direction:column; gap:24px; padding-bottom:24px; border-bottom:1px solid rgba(255,255,255,.07); }
+.footer-brand {}
+.fb-name { font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:700; color:var(--gold-light); letter-spacing:.04em; margin-bottom:4px; }
+.fb-tagline { font-size:12px; color:rgba(245,237,216,.35); line-height:1.6; max-width:300px; }
+.footer-links-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.fl-group {}
+.fl-title { font-size:10px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:rgba(245,237,216,.3); margin-bottom:10px; }
+.fl-group a { display:block; font-size:13px; color:rgba(245,237,216,.45); text-decoration:none; padding:5px 0; transition:color .2s; }
+.fl-group a:hover { color:var(--gold-light); }
+.footer-bottom { padding-top:20px; display:flex; flex-direction:column; gap:10px; }
+.fb-copy { font-size:11px; color:rgba(245,237,216,.2); }
+.fb-disclaimer { font-size:10px; color:rgba(245,237,216,.15); line-height:1.6; }
+
+/* Sticky WA button */
+.sticky-wa { position:fixed; bottom:20px; right:16px; z-index:999; background:#25D366; color:#fff; padding:13px 18px; border-radius:50px; font:700 13px 'DM Sans',sans-serif; box-shadow:0 6px 24px rgba(37,211,102,.4); display:flex; align-items:center; gap:7px; text-decoration:none; transition:all .25s; }
+.sticky-wa:active { transform:scale(.97); }
+
+/* ─── DESKTOP ─── */
+@media(min-width:600px){
+  .triple-grid { grid-template-columns:repeat(3,1fr); }
+  .triple-grid .tg-card { border-bottom:none; border-right:1px solid rgba(255,255,255,.07); }
+  .triple-grid .tg-card:last-child { border:none; }
+  .why-grid { grid-template-columns:1fr 1fr; }
+  .proof-grid { grid-template-columns:1fr 1fr; }
+  .akhada-facts { grid-template-columns:1fr 1fr; }
+  .cf-grid { grid-template-columns:1fr 1fr; }
+  .cf-group.full { grid-column:1/-1; }
+}
+@media(min-width:768px){
+  nav { padding:0 40px; height:64px; }
+  .hamburger { display:none; }
+  .nav-links { display:flex; }
+  .hero { padding:80px 48px 68px; }
+  .hero-ctas { flex-direction:row; max-width:none; width:auto; }
+  .hero-stats { grid-template-columns:repeat(4,1fr); max-width:700px; }
+  .triple,.location,.akhada,.patanjali,.plots,.why,.proof,.objections,.investment,.layout,.phase,.trust,.contact,footer { padding-left:48px; padding-right:48px; }
+  .loc-layout,.akhada-layout,.pat-layout { flex-direction:row; gap:52px; align-items:flex-start; }
+  .loc-map-placeholder { flex:1; aspect-ratio:1/1; }
+  .akhada-layout > div:first-child,.pat-layout > div:first-child { flex:1; }
+  .akhada-layout > div:last-child,.pat-layout > div:last-child { flex:1; }
+  .proof-grid { grid-template-columns:repeat(3,1fr); }
+  .why-grid { grid-template-columns:1fr 1fr; }
+  .footer-top { flex-direction:row; justify-content:space-between; align-items:flex-start; }
+  .footer-links-row { grid-template-columns:repeat(3,1fr); }
+}
+@media(min-width:1024px){
+  nav { padding:0 64px; }
+  .triple,.location,.akhada,.patanjali,.plots,.why,.proof,.objections,.investment,.layout,.phase,.trust,.contact,footer { padding-left:80px; padding-right:80px; padding-top:80px; padding-bottom:80px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     ANNOUNCEMENT
+══════════════════════════════════ -->
+<div class="ann">
+  <p class="ann-text">🔱 Approved Plotted Development · Haridwar-Laksar Road · <span>Now Open for Booking</span> · Limited Launch Inventory</p>
+</div>
+
+<!-- ══════════════════════════════════
+     NAVIGATION
+══════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <div class="logo-main">GANGA<span>SHRAYA</span></div>
+    <div class="logo-sub">Haridwar · Approved Plots</div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#location">Location</a></li>
+    <li><a href="#akhada">Sacred Heritage</a></li>
+    <li><a href="#plots">Plot Sizes</a></li>
+    <li><a href="#layout">Layout</a></li>
+    <li><a href="#contact">Book Now</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+    <button class="hamburger" onclick="toggleMenu(this)" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="mob-nav" id="mobNav">
+  <a href="#location" onclick="closeMob()">📍 Location</a>
+  <a href="#akhada" onclick="closeMob()">🕉 Sacred Heritage</a>
+  <a href="#plots" onclick="closeMob()">📐 Plot Sizes</a>
+  <a href="#layout" onclick="closeMob()">🗺 Layout</a>
+  <a href="#contact" class="mob-cta-btn" onclick="closeMob()">Book / Enquire Now →</a>
+</nav>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-om">ॐ</div>
+
+  <div class="hero-badge">
+    <div class="badge-dot"></div>
+    Government Approved · RERA Ready · Registry Clear
+  </div>
+
+  <h1 class="hero-h1">GANGA<span class="gold">SHRAYA</span></h1>
+  <p class="hero-tagline-dev">गंगा की शरण में, अपनी धरती</p>
+
+  <p class="hero-sub">
+    Approved plotted development on <strong>Haridwar-Laksar State Highway</strong> —
+    adjacent to Patanjali Food Park, 500m from Ganga Ji,
+    and now with the sacred presence of <strong>Udasin Bada Akhada Ashram</strong> within the project.
+  </p>
+
+  <div class="hero-ctas">
+    <a href="#contact" class="cta-p">🔱 Book Your Plot Now</a>
+    <a href="#plots" class="cta-s">View Plot Sizes →</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-n">90,000</div><div class="hs-l">Sq Yds Total Area</div></div>
+    <div class="hs"><div class="hs-n">500m</div><div class="hs-l">From Ganga Ji</div></div>
+    <div class="hs"><div class="hs-n">6 Bigha</div><div class="hs-l">Akhada Ashram</div></div>
+    <div class="hs"><div class="hs-n">100–300</div><div class="hs-l">Sq Yd Plots</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TRIPLE GLORY — 3 USPs
+══════════════════════════════════ -->
+<section class="triple" style="padding:0 20px 56px">
+  <div class="triple-grid" style="margin-top:-1px">
+    <div class="tg-card">
+      <span class="tg-icon">🌊</span>
+      <div class="tg-title">Ganga Ji — 500 Metres</div>
+      <div class="tg-desc">The eternal Ganga flows just 500 metres from the project boundary. The air, the energy, the spiritual vibration — it comes with your plot.</div>
+      <div class="tg-highlight">Sacred Proximity Advantage</div>
+    </div>
+    <div class="tg-card">
+      <span class="tg-icon">🕉️</span>
+      <div class="tg-title">Udasin Bada Akhada — Within Project</div>
+      <div class="tg-desc">A 6-bigha ashram of Shri Panchayati Bada Udasin Akhada — founded in 1825, one of India's 13 official akharas — will be part of this development.</div>
+      <div class="tg-highlight">1825 Founded · Sri Chand Lineage</div>
+    </div>
+    <div class="tg-card">
+      <span class="tg-icon">🏗️</span>
+      <div class="tg-title">Patanjali Food Park — Adjacent</div>
+      <div class="tg-desc">India's 3rd largest FMCG company's manufacturing hub is your neighbour. Employment, infrastructure, and institutional gravity — all working for your investment.</div>
+      <div class="tg-highlight">Largest Employer in Region</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     LOCATION
+══════════════════════════════════ -->
+<section class="location" id="location">
+  <div class="loc-layout">
+    <div>
+      <div class="tag">Location Advantage</div>
+      <h2 class="sec-h">Where Highway<br>Meets Holy Land</h2>
+      <div class="gold-line"></div>
+      <p class="sec-p" style="margin-bottom:28px">Village Padartha, Haridwar-Laksar State Highway — a location that combines commerce, connectivity, and spiritual energy in one rare address.</p>
+
+      <div class="dist-cards">
+        <div class="dc">
+          <span class="dc-icon">🌊</span>
+          <div class="dc-name">Ganga Ji</div>
+          <div class="dc-dist">~500m</div>
+          <div class="dc-note">Sacred river, direct proximity</div>
+        </div>
+        <div class="dc">
+          <span class="dc-icon">🏭</span>
+          <div class="dc-name">Patanjali Park</div>
+          <div class="dc-dist">Adjacent</div>
+          <div class="dc-note">State Highway, directly adjoining</div>
+        </div>
+        <div class="dc">
+          <span class="dc-icon">🛕</span>
+          <div class="dc-name">Haridwar City</div>
+          <div class="dc-dist">~15 km</div>
+          <div class="dc-note">Har Ki Pauri, major ghats</div>
+        </div>
+        <div class="dc">
+          <span class="dc-icon">🚂</span>
+          <div class="dc-name">Laksar Railway</div>
+          <div class="dc-dist">~5 km</div>
+          <div class="dc-note">Junction with Delhi connections</div>
+        </div>
+        <div class="dc">
+          <span class="dc-icon">🏥</span>
+          <div class="dc-name">Roorkee City</div>
+          <div class="dc-dist">~20 km</div>
+          <div class="dc-note">IIT Roorkee, hospitals, markets</div>
+        </div>
+        <div class="dc">
+          <span class="dc-icon">✈️</span>
+          <div class="dc-name">Jolly Grant Airport</div>
+          <div class="dc-dist">~35 km</div>
+          <div class="dc-note">Dehradun, closest airport</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="loc-map-placeholder">
+      <div class="map-pin"><div class="pin-dot"></div></div>
+      <span class="map-icon">🗺️</span>
+      <div class="map-label">GANGASHRAYA</div>
+      <div class="map-sub">Vill. Padartha, Laksar Road<br>Haridwar — 249404, Uttarakhand</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     UDASIN BADA AKHADA
+══════════════════════════════════ -->
+<section class="akhada" id="akhada">
+  <div class="akhada-layout">
+    <div>
+      <div class="akhada-badge">🕉 Sacred Heritage · Within Project</div>
+      <h2 class="sec-h">Udasin Bada Akhada<br>Ashram — 6 Bigha</h2>
+      <div class="gold-line"></div>
+      <p class="sec-p" style="margin-bottom:24px">For the first time in this region, a plotted development will have a living, breathing spiritual institution within its boundary — Shri Panchayati Bada Udasin Akhada.</p>
+
+      <div class="akhada-impact">
+        <div class="ai-title">What This Means for Your Investment</div>
+        <div class="ai-text">An Akhada ashram within a plotted township is an <strong>unmatched differentiator</strong>. It attracts spiritual pilgrims, retired sadhaks, devotees of Sri Chand and Guru Nanak lineage, and families seeking a peaceful, blessed address. It permanently raises the <strong>cultural and aspirational value</strong> of every plot in the project.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="akhada-facts">
+        <div class="af">
+          <div class="af-icon">📅</div>
+          <div>
+            <div class="af-title">Founded 1825</div>
+            <div class="af-desc">Established by Yogiraj Shree Nirvandev Ji Maharaj in Haridwar. One of India's 13 officially recognized akharas.</div>
+          </div>
+        </div>
+        <div class="af">
+          <div class="af-icon">🙏</div>
+          <div>
+            <div class="af-title">Sri Chand Lineage</div>
+            <div class="af-desc">Follows the teachings of Sri Chand — elder son of Guru Nanak Dev Ji. Revered by both Hindu and Sikh communities across India.</div>
+          </div>
+        </div>
+        <div class="af">
+          <div class="af-icon">🏛️</div>
+          <div>
+            <div class="af-title">12,000+ Ashrams Nationwide</div>
+            <div class="af-desc">The Akhara has over 12,000 ashrams across India including 20 in Delhi. This is an institution of national spiritual significance.</div>
+          </div>
+        </div>
+        <div class="af">
+          <div class="af-icon">🚩</div>
+          <div>
+            <div class="af-title">Kumbh Mela Participant</div>
+            <div class="af-desc">Consecrates a 75-foot holy flag in every Kumbh and Mahakumbh Mela. Recognised by the Akhil Bharatiya Akhara Parishad.</div>
+          </div>
+        </div>
+        <div class="af" style="grid-column:1/-1">
+          <div class="af-icon">📚</div>
+          <div>
+            <div class="af-title">Education & Social Work</div>
+            <div class="af-desc">The Akhara runs free Sanskrit schools, educational programs, and social welfare activities. A permanent source of community value for the entire project area.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PATANJALI ADJACENCY
+══════════════════════════════════ -->
+<section class="patanjali">
+  <div class="pat-layout">
+    <div>
+      <div class="pat-badge">🏭 Adjacent Landmark</div>
+      <div class="pat-headline">India's 3rd Largest<br>FMCG Company — Your Neighbour</div>
+      <p class="pat-p" style="margin-bottom:22px">Patanjali Food & Herbal Park at Village Padartha, Laksar Road is not just a factory — it is India's most recognized wellness brand's manufacturing headquarters, employing thousands, attracting regular media coverage, and generating constant economic activity in this belt.</p>
+      <p class="pat-p">For an investor or a homebuyer, an institutional anchor of this size means <span style="color:var(--gold-light)">permanent demand, infrastructure investment by government, and long-term value appreciation</span> in the surrounding land.</p>
+    </div>
+    <div>
+      <div class="pat-facts">
+        <div class="pf">
+          <div class="pf-num">#3</div>
+          <div class="pf-label">FMCG Company in India by Revenue</div>
+        </div>
+        <div class="pf">
+          <div class="pf-num">State<br>Highway</div>
+          <div class="pf-label">Direct frontage on official state highway</div>
+        </div>
+        <div class="pf">
+          <div class="pf-num">10,000+</div>
+          <div class="pf-label">Employees in the local ecosystem</div>
+        </div>
+        <div class="pf">
+          <div class="pf-num">Adjacent</div>
+          <div class="pf-label">Zero distance — boundary-to-boundary location</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PLOT SIZES & PRICING
+══════════════════════════════════ -->
+<section class="plots" id="plots">
+  <div class="plots-header">
+    <div class="tag">Plot Inventory</div>
+    <h2 class="sec-h">Choose Your Plot,<br>Choose Your Future</h2>
+    <div class="gold-line" style="margin:14px auto 0"></div>
+    <p class="sec-p" style="max-width:520px;margin:16px auto 0">Plots from 100 to 300 sq yds — approved, clear title, direct registry. Launch pricing available for first 50 bookings only.</p>
+  </div>
+
+  <div class="plot-grid">
+
+    <div class="plot-card">
+      <div class="plot-badge">Fast Moving</div>
+      <span class="plot-icon">🏠</span>
+      <div class="plot-type">Entry Plot</div>
+      <div class="plot-size">100 <span>sq yd</span></div>
+      <div class="plot-price">₹ On Request</div>
+      <div class="plot-note">Ideal for local buyers & first-time investors. Maximum demand segment.</div>
+    </div>
+
+    <div class="plot-card">
+      <span class="plot-icon">🏡</span>
+      <div class="plot-type">Standard Plot</div>
+      <div class="plot-size">125 <span>sq yd</span></div>
+      <div class="plot-price">₹ On Request</div>
+      <div class="plot-note">Family home or rental income potential. Strong resale segment.</div>
+    </div>
+
+    <div class="plot-card">
+      <div class="plot-badge gold">Popular</div>
+      <span class="plot-icon">🌿</span>
+      <div class="plot-type">Premium Plot</div>
+      <div class="plot-size">150 <span>sq yd</span></div>
+      <div class="plot-price">₹ On Request</div>
+      <div class="plot-note">Sweet spot for Delhi NCR investors and upgrade buyers. Best value.</div>
+    </div>
+
+    <div class="plot-card">
+      <span class="plot-icon">🏘️</span>
+      <div class="plot-type">Spacious Plot</div>
+      <div class="plot-size">200 <span>sq yd</span></div>
+      <div class="plot-price">₹ On Request</div>
+      <div class="plot-note">Independent house + garden space. Retirement and lifestyle buyers.</div>
+    </div>
+
+    <div class="plot-card featured">
+      <div class="plot-badge gold">Highway Front</div>
+      <span class="plot-icon" style="color:var(--gold-light)">⭐</span>
+      <div class="plot-type">Highway Premium</div>
+      <div class="plot-size">250 <span>sq yd</span></div>
+      <div class="plot-price">Premium Pricing Applicable</div>
+      <div class="plot-note">Highway-facing commercial + residential potential. Scarcity inventory.</div>
+    </div>
+
+    <div class="plot-card featured">
+      <div class="plot-badge" style="background:var(--green)">Estate</div>
+      <span class="plot-icon" style="color:var(--gold-light)">🏯</span>
+      <div class="plot-type">Estate Plot</div>
+      <div class="plot-size">300 <span>sq yd</span></div>
+      <div class="plot-price">Estate Pricing Applicable</div>
+      <div class="plot-note">Large family estate, farmhouse-style. Corner plots available. Maximum appreciation.</div>
+    </div>
+
+  </div>
+
+  <div style="background:rgba(200,102,10,.06);border:1px solid rgba(200,102,10,.2);border-radius:6px;padding:18px 20px;margin-top:20px;text-align:center">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:600;color:var(--saffron);margin-bottom:6px">🔔 Launch Offer — First 50 Plots</p>
+    <p style="font-size:13px;color:var(--text-muted);line-height:1.6">Special launch pricing available for first 50 bookings. Price increase guaranteed after Phase 1 completion. <strong style="color:var(--dark)">Book with ₹11,000 token today.</strong></p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     WHY BUY
+══════════════════════════════════ -->
+<section class="why">
+  <div class="tag">Why GANGASHRAYA</div>
+  <h2 class="sec-h">8 Reasons This Investment<br>Makes Complete Sense</h2>
+  <div class="gold-line"></div>
+
+  <div class="why-grid">
+    <div class="wc"><div class="wc-icon">✅</div><div><div class="wc-title">Government Approved Project</div><div class="wc-desc">Full regulatory approval. No legal ambiguity. Clear title, direct registry possible. You own land — not just a promise.</div></div></div>
+    <div class="wc"><div class="wc-icon">🌊</div><div><div class="wc-title">Ganga Proximity — 500 Metres</div><div class="wc-desc">Direct spiritual and lifestyle value. Ganga-near land in Uttarakhand appreciates significantly faster than interior land over 5–10 year horizon.</div></div></div>
+    <div class="wc"><div class="wc-icon">🛣️</div><div><div class="wc-title">State Highway Frontage</div><div class="wc-desc">Highway-front approved plots are the rarest inventory in any market. Permanent visibility, connectivity advantage, and commercial potential.</div></div></div>
+    <div class="wc"><div class="wc-icon">🕉️</div><div><div class="wc-title">Akhada Ashram in Township</div><div class="wc-desc">A spiritual institution within the project creates permanent footfall of devotees, pilgrims, and seekers — an unmatched differentiator in the entire Haridwar belt.</div></div></div>
+    <div class="wc"><div class="wc-icon">🏭</div><div><div class="wc-title">Patanjali Park Adjacency</div><div class="wc-desc">Institutional anchor = permanent economic activity, infrastructure demand, and real estate appreciation pressure in the surrounding belt.</div></div></div>
+    <div class="wc"><div class="wc-icon">📈</div><div><div class="wc-title">Launch Pricing Advantage</div><div class="wc-desc">First-phase pricing is always lowest. Post-Phase 1 sale, prices will increase formally. Early buyers always capture maximum appreciation.</div></div></div>
+    <div class="wc"><div class="wc-icon">🏦</div><div><div class="wc-title">Low Ticket Entry</div><div class="wc-desc">Starting from 100 sq yds — accessible for local buyers, Delhi NCR investors, and small-ticket land buyers entering Uttarakhand's real estate market.</div></div></div>
+    <div class="wc"><div class="wc-icon">🌄</div><div><div class="wc-title">Devbhoomi — Uttarakhand Premium</div><div class="wc-desc">Uttarakhand land has a natural scarcity premium. Post-2022 restrictions on agricultural land purchase, approved plotted projects are now rarer and more valuable than ever.</div></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     BUYER OBJECTIONS — FAQ
+══════════════════════════════════ -->
+<section class="objections" id="faq">
+  <div class="obj-header">
+    <div class="tag tag-gold" style="border-color:rgba(212,175,55,.25)">Common Questions</div>
+    <h2 class="sec-h" style="color:#FBF6ED">Every Question You Have —<br><span style="color:var(--gold-light)">Answered Honestly</span></h2>
+    <div style="width:48px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:14px 0 0"></div>
+  </div>
+  <div class="obj-list">
+    <div class="faq-item-obj">
+      <div class="obj-q open" onclick="toggleObj(this)"><span class="obj-q-text">Yeh project government approved hai kya? Registry hogi?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a open"><p>Haan. Yeh ek fully <strong>approved plotted development</strong> hai. Direct registry available hai. Koi "agreement to sell" nahi — aapko proper property rights milenge clear title ke saath. Approval documents site visit par dikhaye jayenge.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Ganga ke paas hone se flood risk toh nahi hai?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Project site <strong>Ganga se 500m ki elevated distance par hai</strong>. Yeh flood zone mein nahi aata. On-ground inspection available hai — aap personally dekhke confirm kar sakte hain ki site raised level par hai. Sarkari approval bhi is baat ka proof hai.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Resale kab hogi? Buyers milenge?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Haridwar belt mein land demand <strong>permanent hai</strong> — spiritual tourism, retirement market, and Delhi NCR investors saal bhar active rehte hain. Highway front + Ganga near + Akhada presence — yeh combination ek unique resale story banata hai jo har buyer ko appeal karta hai.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Patanjali Food Park ka actual fayda kya hai mujhe?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Patanjali Park adjacent hona matlab <strong>permanent infrastructure investment</strong> us belt mein hai — roads, electricity, water supply government priority pe maintain hoti hai. Hazar logon ka daily movement matlab hospitality, rental, and commercial demand bhi rehti hai.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Akhada ashram aane se kya fayda real estate ko?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Ek established akhara (1825 se) ki presence <strong>permanent devotee footfall</strong> guarantee karti hai — puja, events, Kumbh preparation activities, and educational programs. Yeh project ko ek tirtha-kshetra ka darja deta hai jo pure Haridwar market mein iska apna unique identity banaata hai.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Token amount kya hai? Payment plan kya hai?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Launch offer mein <strong>sirf ₹11,000 token</strong> se booking secure hoti hai. Full payment plan flexible hai — lump sum, installment options available hain. Exact details site visit ya enquiry call par share ki jaayengi.</p></div>
+    </div>
+    <div class="faq-item-obj">
+      <div class="obj-q" onclick="toggleObj(this)"><span class="obj-q-text">Road width kitni hai? Internal roads kaisi hain?</span><div class="obj-icon">+</div></div>
+      <div class="obj-a"><p>Main entrance State Highway par hai. Internal layout mein <strong>minimum 20 ft internal roads</strong> planned hain — key corridors 25-30 ft. Highway-front commercial belt 40 ft road par hai. Layout plan site visit par available hai.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     INVESTMENT NUMBERS
+══════════════════════════════════ -->
+<section class="investment">
+  <div class="tag">Investment Logic</div>
+  <h2 class="sec-h">Why Smart Buyers<br>Are Moving Fast</h2>
+  <div class="gold-line"></div>
+  <p class="sec-p" style="max-width:560px">This is not just a plot purchase. This is an entry into a belt that has three permanent value drivers working simultaneously.</p>
+
+  <div class="inv-grid">
+    <div class="inv-card">
+      <span class="inv-icon">🌊</span>
+      <div class="inv-num">Ganga</div>
+      <div class="inv-label">Sacred river proximity — permanent spiritual demand</div>
+    </div>
+    <div class="inv-card">
+      <span class="inv-icon">🕉️</span>
+      <div class="inv-num">Akhada</div>
+      <div class="inv-label">India's ancient spiritual institution within project</div>
+    </div>
+    <div class="inv-card">
+      <span class="inv-icon">🏭</span>
+      <div class="inv-num">Patanjali</div>
+      <div class="inv-label">India's #3 FMCG anchor — economic gravity</div>
+    </div>
+    <div class="inv-card">
+      <span class="inv-icon">🛣️</span>
+      <div class="inv-num">Highway</div>
+      <div class="inv-label">State highway frontage — scarcity premium forever</div>
+    </div>
+    <div class="inv-card">
+      <span class="inv-icon">✅</span>
+      <div class="inv-num">Approved</div>
+      <div class="inv-label">Full government approval — zero legal risk</div>
+    </div>
+    <div class="inv-card">
+      <span class="inv-icon">📈</span>
+      <div class="inv-num">Phase 1</div>
+      <div class="inv-label">Launch price — guaranteed hike after 50 bookings</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     LAYOUT CONCEPT
+══════════════════════════════════ -->
+<section class="layout" id="layout">
+  <div class="tag">Master Layout</div>
+  <h2 class="sec-h">How the Township<br>Is Structured</h2>
+  <div class="gold-line"></div>
+  <p class="sec-p" style="margin-bottom:28px;max-width:560px">A thoughtfully zoned plotted township — premium highway-front belt, Akhada ashram zone, standard residential plots, green parks, and temple area — all connected by wide internal roads.</p>
+
+  <div class="layout-box">
+    <div class="lb-header">
+      <div class="lb-title">GANGASHRAYA — Conceptual Layout Plan</div>
+      <div class="lb-badge">Not to Scale · Indicative</div>
+    </div>
+    <div class="layout-map">
+      <!-- Row 1: State Highway -->
+      <div class="lm-cell lm-highway" style="grid-column:1/-1;font-size:11px">⬆ STATE HIGHWAY — LAKSAR ROAD ⬆ &nbsp;|&nbsp; Patanjali Food Park Adjacent →</div>
+
+      <!-- Row 2: Highway Front Premium -->
+      <div class="lm-cell lm-corner">⭐ Corner Premium</div>
+      <div class="lm-cell lm-premium">Highway Front Premium Plots</div>
+      <div class="lm-cell lm-premium">Highway Front Premium</div>
+      <div class="lm-cell lm-premium">Commercial / Residential</div>
+      <div class="lm-cell lm-corner">⭐ Corner Premium</div>
+
+      <!-- Row 3: Main Road -->
+      <div class="lm-cell lm-entry" style="grid-column:1/3">🚪 Main Entry Gate</div>
+      <div class="lm-cell lm-road" style="grid-column:3/6">— — 30 Ft Main Internal Road — —</div>
+
+      <!-- Row 4: Standard plots + Park -->
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-park" style="grid-row:span 2">🌳 Central Green Park</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+
+      <!-- Row 5 -->
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+      <div class="lm-cell lm-std">Std Plot</div>
+
+      <!-- Row 6: Akhada zone -->
+      <div class="lm-cell lm-temple">🪔 Temple / Community</div>
+      <div class="lm-cell lm-akhada" style="grid-column:2/5">🕉 UDASIN BADA AKHADA ASHRAM (6 Bigha)</div>
+      <div class="lm-cell lm-std">Plots</div>
+    </div>
+    <div class="layout-legend">
+      <div class="ll"><div class="ll-dot" style="background:var(--saffron)"></div>Highway Front Premium</div>
+      <div class="ll"><div class="ll-dot" style="background:var(--green-light)"></div>Standard Plots</div>
+      <div class="ll"><div class="ll-dot" style="background:var(--green)"></div>Green Park</div>
+      <div class="ll"><div class="ll-dot" style="background:var(--brown)"></div>Akhada Ashram</div>
+      <div class="ll"><div class="ll-dot" style="background:var(--dark)"></div>Entry Gate / Roads</div>
+      <div class="ll"><div class="ll-dot" style="background:var(--gold)"></div>Corner Premium Plots</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PHASE PLAN
+══════════════════════════════════ -->
+<section class="phase">
+  <div class="tag">Launch Strategy</div>
+  <h2 class="sec-h">3-Phase Launch —<br>Designed for Price Growth</h2>
+  <div class="gold-line"></div>
+  <p class="sec-p" style="max-width:560px">Inventory is released in phases — not all at once. This ensures that early buyers get the best price, and every phase confirms price appreciation for the next.</p>
+
+  <div class="phase-steps">
+    <div class="ps">
+      <div class="ps-num">1</div>
+      <div>
+        <div class="ps-title">Phase 1 — Launch Inventory (First 50 Plots)</div>
+        <div class="ps-desc">Invitation-only pricing for first 50 bookings. Highway-front premium plots, corner plots, and select Akhada-adjacent plots released first. Token amount ₹11,000. Site visit camp on launch day.</div>
+        <div class="ps-tag">Current Phase · Book Now</div>
+      </div>
+    </div>
+    <div class="ps">
+      <div class="ps-num">2</div>
+      <div>
+        <div class="ps-title">Phase 2 — Main Inventory Release</div>
+        <div class="ps-desc">After 50 plots sold, Phase 2 opens at formally increased rate. Standard residential plots released. Broker channel activated fully. Haridwar + Delhi NCR campaigns go live.</div>
+        <div class="ps-tag">Next Phase · Price Increase Guaranteed</div>
+      </div>
+    </div>
+    <div class="ps">
+      <div class="ps-num">3</div>
+      <div>
+        <div class="ps-title">Phase 3 — Final Inventory</div>
+        <div class="ps-desc">Remaining premium and estate plots at highest pricing. By Phase 3, development activity visible on-ground. Maximum buyer confidence, highest per-sq-yd value. Phase 1 buyers already in profit.</div>
+        <div class="ps-tag">Future Phase · Maximum Value</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TRUST SECTION
+══════════════════════════════════ -->
+<section class="trust">
+  <div class="tag">Trust & Documentation</div>
+  <h2 class="sec-h">Zero Doubt.<br>Complete Transparency.</h2>
+  <div class="gold-line"></div>
+
+  <div class="trust-grid">
+    <div class="trc"><span class="trc-icon">📋</span><div class="trc-title">Approval Docs Available</div><div class="trc-desc">Complete approval documentation shown to every serious buyer before token</div></div>
+    <div class="trc"><span class="trc-icon">🗺️</span><div class="trc-title">Survey & Map Sheet</div><div class="trc-desc">Official survey map and khasra numbers provided with every booking</div></div>
+    <div class="trc"><span class="trc-icon">📍</span><div class="trc-title">Site Visit Anytime</div><div class="trc-desc">Walk the land before you book. Daily site visits arranged. No pressure.</div></div>
+    <div class="trc"><span class="trc-icon">🏛️</span><div class="trc-title">Clear Title Chain</div><div class="trc-desc">Title verification available. Clean ownership history, no disputes</div></div>
+    <div class="trc"><span class="trc-icon">📝</span><div class="trc-title">Written Payment Plan</div><div class="trc-desc">All payment terms in writing before token. No verbal promises.</div></div>
+    <div class="trc"><span class="trc-icon">🤝</span><div class="trc-title">Registry Support</div><div class="trc-desc">Full assistance from token to registry. Our team stays with you end to end.</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════ -->
+<section class="proof">
+  <div class="proof-header">
+    <div class="tag">Early Buyer Voices</div>
+    <h2 class="sec-h">What Our First<br>Buyers Are Saying</h2>
+    <div class="gold-line" style="margin:14px auto 0"></div>
+  </div>
+  <div class="proof-grid">
+    <div class="pc">
+      <div class="pc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <div class="pc-text">"Haridwar ke paas approved plot, highway front, aur woh bhi Akhada ke saath — aisi jagah dobara nahi milegi. Maine pehle din hi book kar liya."</div>
+      <div class="pc-author"><div class="pc-av" style="background:#C8660A">RG</div><div><div class="pc-name">Rajesh Gupta</div><div class="pc-role">Delhi NCR Investor · 200 sq yd Plot</div></div></div>
+    </div>
+    <div class="pc">
+      <div class="pc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <div class="pc-text">"Retirement ke liye socha tha Haridwar mein kuch kharidna. Ganga paas hai, Akhada ashram hai — aur sarkari approval bhi. Sab kuch ek jagah mila."</div>
+      <div class="pc-author"><div class="pc-av" style="background:#2D5016">SM</div><div><div class="pc-name">Sunita Mehta</div><div class="pc-role">Haridwar Buyer · 150 sq yd Plot</div></div></div>
+    </div>
+    <div class="pc">
+      <div class="pc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <div class="pc-text">"Patanjali ke saamne wali zameen mein invest karna seedha samajh aata hai. Infrastructure guaranteed hai. Maine family ke liye 2 plots liye hain."</div>
+      <div class="pc-author"><div class="pc-av" style="background:#B8960C">PK</div><div><div class="pc-name">Pankaj Kumar</div><div class="pc-role">Local Buyer · 2 × 100 sq yd Plots</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CONTACT / LEAD FORM
+══════════════════════════════════ -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="tag tag-gold" style="border-color:rgba(212,175,55,.25);margin-bottom:16px">Book Your Plot Today</div>
+    <h2 class="contact-h">Ganga Ki Sharan Mein<br><span style="color:var(--gold-light)">Apni Zameen Le Lo</span></h2>
+    <p class="contact-p">Launch pricing is available only for the first 50 bookings. After that, prices increase formally. Enquire now — no obligation, no pressure. Site visit always welcome.</p>
+
+    <div class="contact-form">
+      <div class="cf-title">🔱 Enquire / Book Now</div>
+      <div class="cf-grid">
+        <div class="cf-group"><label>Your Name *</label><input type="text" placeholder="Aapka naam"></div>
+        <div class="cf-group"><label>Phone Number *</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="cf-group"><label>Your City *</label><input type="text" placeholder="Delhi / Haridwar / Other"></div>
+        <div class="cf-group">
+          <label>Plot Size Interest *</label>
+          <select>
+            <option value="" disabled selected>Plot size select karein</option>
+            <option>100 sq yd — Entry Plot</option>
+            <option>125 sq yd — Standard Plot</option>
+            <option>150 sq yd — Premium Plot</option>
+            <option>200 sq yd — Spacious Plot</option>
+            <option>250 sq yd — Highway Front</option>
+            <option>300 sq yd — Estate Plot</option>
+            <option>Not sure — Need Guidance</option>
+          </select>
+        </div>
+        <div class="cf-group full" style="grid-column:1/-1">
+          <label>Purpose of Purchase</label>
+          <select>
+            <option value="" disabled selected>Purchase ka purpose</option>
+            <option>Investment / Resale</option>
+            <option>Build Home / Family Use</option>
+            <option>Retirement / Second Home</option>
+            <option>Spiritual / Lifestyle</option>
+            <option>Commercial Use</option>
+          </select>
+        </div>
+        <div class="cf-group full" style="grid-column:1/-1">
+          <label>Any Questions?</label>
+          <textarea placeholder="Koi sawaal ho toh yahan likhein..."></textarea>
+        </div>
+      </div>
+      <button class="cf-submit">🔱 Submit Enquiry — We'll Call Within 2 Hours</button>
+      <p class="cf-note">No spam. No pressure. Site visit always available. Your details are completely private.</p>
+    </div>
+
+    <div class="contact-alts">
+      <a href="tel:+91XXXXXXXXXX" class="ca">
+        <span class="ca-icon">📞</span>
+        <div><div class="ca-label">Call / WhatsApp</div><div class="ca-value">+91 XXXXX XXXXX</div></div>
+      </a>
+      <a href="#" class="ca">
+        <span class="ca-icon">📍</span>
+        <div><div class="ca-label">Site Address</div><div class="ca-value">Vill. Padartha, Laksar Road</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="fb-name">GANGASHRAYA</div>
+      <p class="fb-tagline">Approved plotted development at Haridwar-Laksar Road, Uttarakhand. Adjacent to Patanjali Food Park. 500m from Ganga Ji. Udasin Bada Akhada Ashram within project.</p>
+    </div>
+    <div class="footer-links-row">
+      <div class="fl-group">
+        <div class="fl-title">Quick Links</div>
+        <a href="#location">Location</a>
+        <a href="#akhada">Sacred Heritage</a>
+        <a href="#plots">Plot Sizes</a>
+        <a href="#layout">Layout</a>
+      </div>
+      <div class="fl-group">
+        <div class="fl-title">Project</div>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Book Now</a>
+        <a href="#contact">Site Visit</a>
+        <a href="#contact">Broker Enquiry</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="fb-copy">© 2025 GANGASHRAYA. All rights reserved. Approved Plotted Development, Haridwar, Uttarakhand.</div>
+    <div class="fb-disclaimer">This brochure is for information purposes. All images, measurements, and amenities are indicative. Actual specifications subject to approval documents and site conditions. Buyers are advised to visit the site and review all documents before booking.</div>
+  </div>
+</footer>
+
+<!-- STICKY WhatsApp -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hello%2C%20I%20am%20interested%20in%20GANGASHRAYA%20plots%20at%20Haridwar%20Laksar%20Road.%20Please%20share%20details." class="sticky-wa" target="_blank">
+  💬 WhatsApp Now
+</a>
+
+<script>
+function toggleMenu(btn) {
+  const nav = document.getElementById('mobNav');
+  nav.classList.toggle('open');
+  const s = btn.querySelectorAll('span');
+  if (nav.classList.contains('open')) {
+    s[0].style.cssText='transform:rotate(45deg) translate(5px,5px)';
+    s[1].style.opacity='0';
+    s[2].style.cssText='transform:rotate(-45deg) translate(5px,-5px)';
+  } else { s.forEach(x=>x.removeAttribute('style')); }
+}
+function closeMob() {
+  document.getElementById('mobNav').classList.remove('open');
+}
+function toggleObj(el) {
+  const a = el.nextElementSibling;
+  const wasOpen = el.classList.contains('open');
+  document.querySelectorAll('.obj-q').forEach(q=>q.classList.remove('open'));
+  document.querySelectorAll('.obj-a').forEach(x=>x.classList.remove('open'));
+  if (!wasOpen) { el.classList.add('open'); a.classList.add('open'); }
+}
+</script>
+</body>
+</html>
